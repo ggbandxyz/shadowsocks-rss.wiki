@@ -4,15 +4,21 @@
 
 centos：
 
-yum install python-setuptools && easy_install pip
-yum install git
+> yum install python-setuptools && easy_install pip
+
+> yum install git
+
 ubuntu/debian：
 
-apt-get install python-pip
-apt-get install git
+> apt-get install python-pip
+
+
+> apt-get install git
+
+
 ### 获取源代码
 
-git clone -b manyuser https://github.com/Ssrbackup/shadowsocksr.git
+> git clone -b manyuser https://github.com/ggbandxyz/shadowsocksr.git
 
 执行完毕后此目录会新建一个shadowsocks目录，其中根目录的是多用户版（即数据库版），子目录中的是单用户版。
 
@@ -24,8 +30,10 @@ git clone -b manyuser https://github.com/Ssrbackup/shadowsocksr.git
 
 进入根目录初始化配置(假设根目录在~/shadowsocksr，如果不是，命令需要适当调整)：
 
-cd ~/shadowsocksr
-bash initcfg.sh
+> cd ~/shadowsocksr
+
+> bash initcfg.sh
+
 shadowsocksr目录内，对userapiconfig.py里以下内容进行相应修改：
 
 API_INTERFACE = 'mudbjson' #修改接口类型
@@ -73,3 +81,6 @@ git pull
 如果你的服务端python版本在2.6以下，那么必须更新python到2.6.x或2.7.x版本
 
 其它参见 https://github.com/Ssrbackup/shadowsocks-rss/wiki/ulimit
+***
+
+***
